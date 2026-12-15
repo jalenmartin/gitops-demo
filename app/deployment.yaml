@@ -6,7 +6,7 @@ metadata:
     app.kubernetes.io/name: demo-web
 spec:
   progressDeadlineSeconds: 30
-  replicas: 3
+  replicas: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: demo-web
